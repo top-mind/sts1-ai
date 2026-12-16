@@ -1,0 +1,101 @@
+{"input":"pick grid 18","kind":"GRID_SELECT","floor":45}
+{"input":"play 0 tn","kind":"COMBAT_TURN","floor":50}
+{"input":"play 2 tn","kind":"COMBAT_TURN","floor":50}
+{"input":"play 2 t2","kind":"COMBAT_TURN","floor":50}
+{"input":"end","kind":"COMBAT_TURN","floor":50}
+{"input":"play 4 tn","kind":"COMBAT_TURN","floor":50}
+{"input":"play 4 tn","kind":"COMBAT_TURN","floor":50}
+{"input":"play 4 tn","kind":"COMBAT_TURN","floor":50}
+{"input":"play 3 tn","kind":"COMBAT_TURN","floor":50}
+{"input":"play 1 t2","kind":"COMBAT_TURN","floor":50}
+{"input":"play 2 tn","kind":"COMBAT_TURN","floor":50}
+{"input":"play 3 t2","kind":"COMBAT_TURN","floor":50}
+{"input":"play 0 t2","kind":"COMBAT_TURN","floor":50}
+{"input":"end","kind":"COMBAT_TURN","floor":50}
+{"input":"play 1 t2","kind":"COMBAT_TURN","floor":50}
+{"input":"play 0 tn","kind":"COMBAT_TURN","floor":50}
+{"input":"play 3 t2","kind":"COMBAT_TURN","floor":50}
+{"input":"play 0 t2","kind":"COMBAT_TURN","floor":50}
+{"input":"confirm","kind":"MAP","floor":50}
+{"input":"play 3 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 1 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 2 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 1 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"end","kind":"COMBAT_TURN","floor":51}
+{"input":"play 4 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"pick hand 0","kind":"HAND_SELECT","floor":51}
+{"input":"play 4 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 0 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 1 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 3 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 2 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 0 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 1 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 2 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"pick grid 5","kind":"GRID_SELECT","floor":51}
+{"input":"play 2 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 2 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 3 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 4 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"pick hand 3","kind":"HAND_SELECT","floor":51}
+{"input":"end","kind":"COMBAT_TURN","floor":51}
+{"input":"play 0 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 3 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 1 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"pick hand 2","kind":"HAND_SELECT","floor":51}
+{"input":"play 1 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"end","kind":"COMBAT_TURN","floor":51}
+{"input":"play 1 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"pick hand 1","kind":"HAND_SELECT","floor":51}
+{"input":"play 0 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"end","kind":"COMBAT_TURN","floor":51}
+{"input":"play 0 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 1 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 0 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 3 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 3 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 2 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"pick hand 2","kind":"HAND_SELECT","floor":51}
+{"input":"play 3 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 5 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"pick hand 0","kind":"HAND_SELECT","floor":51}
+{"input":"play 5 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 3 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 7 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 4 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"end","kind":"COMBAT_TURN","floor":51}
+{"kind":"COMBAT_TURN","input":"end","floor":51,"label":"End turn","played":0,"agreed":false,"options":[{"action":22,"input":"play 3 tn","label":"武装+","p":0.7846,"win":0.957},{"action":36,"input":"play 5 tn","label":"黏液","p":0.2153,"win":0.9565}]}
+{"input":"play 7 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"pick hand 2","kind":"HAND_SELECT","floor":51}
+{"input":"play 0 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 7 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 5 tn","kind":"COMBAT_TURN","floor":51}
+{"kind":"COMBAT_TURN","input":"play 9 tn","floor":51,"label":"破灭+","played":64,"agreed":false,"options":[{"action":1,"input":"play 0 tn","label":"破灭+","p":0.4738,"win":0.9501},{"action":64,"input":"play 9 tn","label":"破灭+","p":0.4738,"win":0.9497}]}
+{"input":"play 9 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 3 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 1 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"pick hand 2","kind":"HAND_SELECT","floor":51}
+{"input":"play 1 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 2 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"end","kind":"COMBAT_TURN","floor":51}
+{"input":"play 5 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 7 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 9 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 5 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 5 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 1 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 4 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"pick hand 0","kind":"HAND_SELECT","floor":51}
+{"input":"play 3 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 7 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 7 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 5 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 1 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"play 4 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"end","kind":"COMBAT_TURN","floor":51}
+{"input":"play 5 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 5 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 5 tn","kind":"COMBAT_TURN","floor":51}
+{"input":"play 0 t0","kind":"COMBAT_TURN","floor":51}
+{"input":"confirm","kind":"MAP","floor":51}
+{"input":"opt 0","kind":"MAP","floor":52}
